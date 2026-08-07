@@ -1,0 +1,83 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Blender and large 3D/source assets
+*.blend
+*.blend1
+*.blend2
+*.fbx
+*.glb
+*.gltf
+*.obj
+*.hdr
+*.exr
+assets/
+drone/
+textures/
+
+# Generated media and labels
+*.png
+*.jpg
+*.jpeg
+*.mp4
+*.avi
+*.mov
+*.pt
+*.onnx
+!preview_quadcopter_soft_v2_00001.png
+!fixedwing_project/preview_recompose_soft_00001.png
+!hexacopter_project/preview_10-20_00001.png
+
+# Datasets, runs, render batches, and temporary output
+datasets/
+runs/
+output*/
+test_output/
+*_clip_*/
+remote_*_batch/
+square_*/
+yolo_preview_local/
+_tmp*/
+sandbox-output/
+
+# Build and packaged distributions
+build/
+dist/
+$out/
+portable_bundle/
+drone_generation_bundle*/
+*.zip
+*.7z
+*.exe
+*.pkg
+*.spec
+
+# Extracted or unrelated analysis artifacts
+static-analysis/
+static-source/
+source/
+docx-render/
+build_incident_report.py
+*.docx
+~$*
+*.wsb
+
