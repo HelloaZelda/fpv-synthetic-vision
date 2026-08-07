@@ -34,6 +34,23 @@ assets/
 drone/
 textures/
 
+# Runtime models included through Git LFS
+!assets/
+assets/*
+!assets/models/
+assets/models/*
+!assets/models/quad_fpv.glb
+!fixedwing_project/assets/
+fixedwing_project/assets/*
+!fixedwing_project/assets/models/
+fixedwing_project/assets/models/*
+!fixedwing_project/assets/models/fixed_wing.glb
+!hexacopter_project/assets/
+hexacopter_project/assets/*
+!hexacopter_project/assets/models/
+hexacopter_project/assets/models/*
+!hexacopter_project/assets/models/hexacopter_candidate.glb
+
 # Generated media and labels
 *.png
 *.jpg
@@ -80,4 +97,3 @@ build_incident_report.py
 *.docx
 ~$*
 *.wsb
-
