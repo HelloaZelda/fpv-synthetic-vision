@@ -75,7 +75,7 @@ Blender-only modules such as `bpy` and `mathutils` are provided by Blender and a
 
 ## Model assets / 模型资源
 
-Large 3D models, HDRI files, rendered datasets, and trained weights are intentionally excluded from Git. Place your own licensed assets at the following paths, or pass an explicit path using the available CLI options:
+The three runtime models are included through Git LFS at their default paths:
 
 ```text
 assets/models/quad_fpv.glb
@@ -83,7 +83,14 @@ fixedwing_project/assets/models/fixed_wing.glb
 hexacopter_project/assets/models/hexacopter_candidate.glb
 ```
 
-> Only use models and textures whose licenses permit your intended use and redistribution.
+After cloning, download the LFS objects with:
+
+```bash
+git lfs install
+git lfs pull
+```
+
+The quadcopter model is distributed under CC BY 4.0 with attribution to SDC PERFORMANCE™️. The provenance and redistribution terms for the fixed-wing and candidate hexacopter models were not present in the local project archive; review [`MODEL_ASSETS.md`](MODEL_ASSETS.md) before redistributing or using them commercially.
 
 ## Quick start / 快速开始
 
@@ -122,7 +129,7 @@ See [`UBUNTU_RUN.md`](UBUNTU_RUN.md) and the variant-specific READMEs for more e
 
 ## Repository policy / 仓库策略
 
-This repository tracks source code and small previews only. Generated datasets, videos, weights, Blender files, third-party models, and packaged applications remain local. This keeps the repository reviewable and avoids accidental publication of private or unlicensed artifacts.
+This repository tracks source code, three Git LFS runtime models, and small previews. Generated datasets, videos, weights, Blender files, HDRI textures, and packaged applications remain local. This keeps the repository reviewable and avoids accidental publication of private artifacts.
 
-本仓库只跟踪源码和少量预览图；数据集、视频、模型权重、Blender 工程、第三方模型及打包程序均保留在本地。
+本仓库跟踪源码、三个 Git LFS 运行模型和少量预览图；数据集、视频、模型权重、Blender 工程、HDRI 贴图及打包程序仍保留在本地。
 
